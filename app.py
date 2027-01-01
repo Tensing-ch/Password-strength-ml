@@ -806,18 +806,6 @@ with tab_eval:
 
 # ==================== TAB 5: METHODOLOGY ====================
 with tab_about:
-    st.markdown("### Project #74 — Architecture, ML Rigor & Ethics")
-    st.markdown(
-        """
-| Field | Details |
-| :--- | :--- |
-| **S.No** | 74 |
-| **Project Title** | Password Strength Classification and Breach-Risk Estimation Using Machine Learning |
-| **Domain** | Cybersecurity / Machine Learning |
-| **Core Tech Stack** | `scikit-learn`, `Streamlit`, `pandas`, `NumPy`, `Plotly`, `joblib` |
-        """
-    )
-
     m_col1, m_col2 = st.columns(2, gap="large")
     with m_col1:
         st.markdown("#### Dual-Task ML Pipeline")
